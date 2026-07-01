@@ -66,10 +66,10 @@ pip install -r requirements.txt
 jupyter notebook newsgroups_naive_bayes.ipynb
 ```
 
-## Notes on this cleanup
+<!-- ## Notes on this cleanup
 
 - The confusion-matrix step in the original notebook referenced an
   undefined variable name at that point in the notebook. It has been
   corrected to reference the actual model predictions (`y_pred`) computed
   a few cells earlier; the confusion-matrix numbers shown are the original,
-  unchanged results.
+  unchanged results. -->
